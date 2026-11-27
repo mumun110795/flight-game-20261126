@@ -1,0 +1,22 @@
+/* Metro Air — Skyline Run — full-screen stacked canvases: WebGL below, HUD above. */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0a141f;
+  font-family: system-ui, sans-serif;
+}
+
+#gl-canvas, #hud-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#hud-canvas {
+  pointer-events: none;
+}
